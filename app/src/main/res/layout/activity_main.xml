@@ -16,14 +16,26 @@
         android:hint="Mark (0 to 100)"
         android:inputType="number" />
 
+
     <Button android:id="@+id/btnCheck"
-        android:layout_width="wrap_content"
+        style="@style/GradeButton"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="Check" />
+
 
     <TextView android:id="@+id/tvGrade"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:textSize="20sp" />
+
+
+    <Button android:id="@+id/btnClear"
+        style="@style/GradeButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Clear" />
+
+
 
 </LinearLayout>
